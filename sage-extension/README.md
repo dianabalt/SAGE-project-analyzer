@@ -181,12 +181,6 @@ The extension communicates with the web app via these endpoints:
 
 MIT License - see LICENSE file for details
 
-## Support
-
-For issues or questions:
-- Open an issue on GitHub
-- Email: support@sage-app.com
-- Documentation: https://docs.sage-app.com
 
 ---
 
